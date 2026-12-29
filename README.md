@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/202-TM/team-roster/main/assets/banner-roster.png" width="900" alt="202.TM 成员名册与组织变动志横幅" />
+  <img src="https://raw.githubusercontent.com/202-TM/team-roster/main/assets/banner-roster.png?v=2" width="900" alt="202.TM 成员名册与组织变动志横幅" />
 </p>
 
 <h1 align="center">202.TM · 成员名册与组织变动志</h1>
