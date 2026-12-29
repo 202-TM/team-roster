@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 组织荣誉登记请前往 hall-of-honors
+    url: https://github.com/202-TM/hall-of-honors/issues/new/choose
+    about: 集体荣誉与开源里程碑归档
+  - name: 竞赛奖状登记请前往 competition-awards
+    url: https://github.com/202-TM/competition-awards/issues/new/choose
+    about: 学科竞赛与黑客松脱敏奖状归档

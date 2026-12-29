@@ -1,0 +1,49 @@
+name: 组织人员变动 / 成员名片更新
+description: 登记新成员入队、完善成员技术方向、调整角色分工、转荣誉校友或退出组织
+title: "[Roster] 变动类型 - @GitHubID"
+labels: ["roster"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        所有公开变动将同步记入 `README.md` 与 `CHANGELOG.md`。为保护隐私，请仅使用 GitHub ID 与公开昵称，勿填写真实姓名、学号或手机号。
+  - type: dropdown
+    id: change_type
+    attributes:
+      label: 变动类型
+      options:
+        - 完善个人方向与技术栈
+        - "[Joined] 新成员加入"
+        - "[Role] 角色 / 负责模块调整"
+        - "[Alumni] 转为荣誉校友"
+        - "[Departed] 退出组织"
+    validations:
+      required: true
+  - type: input
+    id: member_handle
+    attributes:
+      label: 涉及成员 GitHub ID
+      placeholder: "例如：@Anmuxii-web"
+    validations:
+      required: true
+  - type: input
+    id: effective_date
+    attributes:
+      label: 生效日期
+      placeholder: "例如：2026-12-29"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 变动详情 / 个人简介补充
+      placeholder: "填写新角色、负责模块、技术栈或变动原因"
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 公开确认
+      options:
+        - label: 本次信息已获当事成员知情同意，且不含学号、身份证号、手机号等个人隐私
+          required: true
